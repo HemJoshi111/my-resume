@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% --- THEME & STYLING ---
+\moderncvstyle{banking} 
+\moderncvcolor{burgundy}
+
+% --- CHARACTER ENCODING ---
+\usepackage[utf8]{inputenc}
+
+% --- PAGE LAYOUT ---
+\usepackage[scale=0.88, top=1.2cm, bottom=1.2cm, left=1.2cm, right=1.2cm]{geometry}
+
+% Ensure links are clickable but hide ugly boxes
+\usepackage[hidelinks,unicode]{hyperref}
+
+% --- CUSTOM BRAND COLORS ---
+\definecolor{linkedin}{HTML}{0077B5}  % LinkedIn Blue
+\definecolor{github}{HTML}{181717}    % GitHub Black
+\definecolor{gmail}{HTML}{DB4437}     % Gmail Red
+\definecolor{location}{HTML}{EA4335}  % Google Maps Red
+\definecolor{phone}{HTML}{2E7D32}     % Phone Green 
+\definecolor{website}{HTML}{0056B3}   % Web Blue
+
+% --- PERSONAL DATA ---
+\name{Hem Raj Joshi}{} 
+
+% --- CUSTOM HEADER BLOCK ---
+\title{Computer Engineer \\ Full Stack Developer (MERN)%
+    \\[0.3cm]%
+    \centering\fontsize{10}{12}\selectfont\normalfont\color{black}%
+    % LINE 1: Location, Phone, Email
+    \textcolor{location}{\faMapMarker} Kathmandu, Nepal \quad %
+    \textcolor{phone}{\faMobile} +977 9848983619 \quad %
+    \textcolor{gmail}{\faEnvelope} \href{mailto:hemzoce50@gmail.com}{hemzoce50@gmail.com}%
+    \\[0.15cm]%
+    % LINE 2: Portfolio, LinkedIn, GitHub
+    \textcolor{website}{\faGlobe} \href{https://www.hemjoshi.com.np}{www.HemJoshi.com.np} \quad %
+    \textcolor{linkedin}{\faLinkedin} \href{https://www.linkedin.com/in/hem-joshii}{hem-joshii} \quad %
+    \textcolor{github}{\faGithub} \href{https://github.com/HemJoshi111}{HemJoshi111}%
+}
+
+% --- CONTENT ---
+\begin{document}
+
+\makecvtitle
+\vspace*{-14mm} % Adjust space to pull content up
+
+% --- OVERRIDE METADATA ---
+% We place this here to ensure it overwrites any defaults set by moderncv
+\hypersetup{
+    pdftitle={Hem Raj Joshi - Computer Engineer | Full Stack Developer},
+    pdfauthor={Hem Raj Joshi},
+    pdfsubject={Professional Resume},
+    pdfkeywords={MERN Stack, React, Node.js, Java, Computer Engineer, Full Stack Developer, Nepal, Software Engineer}
+}
+
+% --- PROFESSIONAL SUMMARY ---
+\section{Professional Summary}
+\small{
+\textbf{Computer Engineering graduate} with a strong foundation in CS fundamentals like Data Structures, Algorithms, and OOP. Specialized in \textbf{Full Stack Development} using the MERN Stack to build scalable web applications. Proficient in designing secure RESTful APIs and responsive user interfaces. Passionate about writing clean, maintainable code and eager to join an engineering team to contribute to innovative software solutions.
+}
+
+% --- TECHNICAL SKILLS ---
+\section{Technical Skills}
+\begin{itemize}
+    % Using 'color1' (Burgundy) for all skill icons to maintain a professional, uniform look
+    \item[\textcolor{color1}{\faCode}] \textbf{Languages \& Core:} JavaScript (ES6+), TypeScript, Java (OOP), C++, SQL, HTML5, CSS3.
+    \item[\textcolor{color1}{\faDesktop}] \textbf{Frontend Development:} React.js, Next.js, TanStack Query, Redux Toolkit, Tailwind CSS, Responsive Design.
+    \item[\textcolor{color1}{\faServer}] \textbf{Backend Development:} Node.js, Express.js, REST API Architecture, JWT Authentication, Middleware Design.
+    \item[\textcolor{color1}{\faDatabase}] \textbf{Databases:} MongoDB (Aggregations/Mongoose), MySQL, PostgreSQL, Database Normalization.
+    \item[\textcolor{color1}{\faCogs}] \textbf{Engineering \& Tools:} Git/GitHub, Docker, VS Code, Postman, Linux, Agile/Scrum.
+    \item[\textcolor{color1}{\faGraduationCap}] \textbf{Theoretical Foundations:} Data Structures \& Algorithms (DSA), DBMS, Operating Systems, Computer Networks, Artificial Intelligence, System Design.
+\end{itemize}
+
+% --- KEY ENGINEERING PROJECTS ---
+\section{Key Engineering Projects}
+
+\begin{itemize}
+    \item[\textcolor{color1}{\faGlobe}] \textbf{Connect Verse} \textit{(Social Media Platform)} \href{https://connect-verse.pages.dev/}{\textcolor{color1}{\faLink}} \hfill \textit{React, Node.js, MongoDB, TanStack Query}
+    \begin{itemize}
+        \item Developed a full-stack social media application allowing users to share posts, follow connections, and interact via likes/comments.
+        \item Implemented secure \textbf{Authentication} using JWT and HttpOnly cookies to protect user sessions and prevent XSS attacks.
+        \item Leveraged \textbf{TanStack Query} for efficient server state management, optimistic updates, and caching to ensure high performance.
+        \item Integrated \textbf{Cloudinary} for optimized image uploads and storage, handling user profile avatars and post media seamlessly.
+        \item Designed a modern, responsive user interface using \textbf{Tailwind CSS} and DaisyUI, ensuring cross-browser compatibility.
+    \end{itemize}
+    \vspace{2mm} 
+
+    \item[\textcolor{color1}{\faPen}] \textbf{Tech Blog Application} \textit{(Content Management System)} \href{https://hemjoshi-blog.vercel.app/}{\textcolor{color1}{\faLink}} \hfill \textit{React, Node.js, MongoDB, Context API}
+    \begin{itemize}
+        \item Built a dynamic blogging platform featuring a rich-text editor for creating, editing, and publishing technical articles.
+        \item Architected a centralized state management system using React \textbf{Context API} and custom hooks for handling user authentication.
+        \item Developed a secure backend API with \textbf{Express.js} middleware for error handling and role-based access control (Admin/User).
+        \item Implemented a responsive dashboard for authors to manage their posts, enabling CRUD operations with real-time feedback.
+    \end{itemize}
+    \vspace{2mm}
+
+    \item[\textcolor{color1}{\faUtensils}] \textbf{FoodHub} \textit{(Multi-Platform Food Delivery System)} \href{https://github.com/HemJoshi111/online-food-ordering-system}{\textcolor{color1}{\faGithub}} \hfill \textit{Java (Android), PHP, MySQL}
+    \begin{itemize}
+        \item Engineered a comprehensive system comprising a Native \textbf{Android App} for customers and a Web Portal for restaurant admins.
+        \item Developed the mobile app using \textbf{Java} and XML, featuring recycler views for menu browsing and activities for order tracking.
+        \item Built a robust backend using \textbf{PHP and MySQL}, implementing complex SQL queries to manage orders, inventory, and user data.
+        \item Created a Super Admin dashboard to oversee platform operations, managing restaurant approvals and generating sales reports.
+    \end{itemize}
+\end{itemize}
+
+% --- EDUCATION ---
+\section{Education}
+\cventry{2021 -- 2025}{Bachelor of Computer Engineering}{Pokhara University}{Nepal}{CGPA: 3.35/4.0}{
+\textbf{Core Engineering Modules:} Data Structures \& Algorithms, Object-Oriented Software Engineering, DBMS, Computer Networks, Operating Systems, Cloud Computing, System Design, Artificial Intelligence.
+}
+
+% --- LEADERSHIP & ADDITIONAL INFORMATION ---
+\section{Leadership \& Additional Information}
+\begin{itemize}
+    \item[\textcolor{color1}{\faUsers}] \textbf{Leadership:} Led the development team for the Final Year Project, coordinating tasks using Agile methodologies and ensuring timely delivery.
+    \item[\textcolor{color1}{\faLanguage}] \textbf{Languages:} English (Professional Working Proficiency), Nepali (Native).
+    \item[\textcolor{color1}{\faLightbulb}] \textbf{Soft Skills:} Technical Documentation, Cross-functional Communication, Analytical Problem-Solving, Adaptability.
+\end{itemize}
+
+\end{document}
